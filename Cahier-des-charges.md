@@ -6,14 +6,14 @@ L’entreprise souhaite adopter une téléphonie basée sur IP. Cela signiﬁe q
 2. Les employés disposent de softphones sur leurs ordinateurs, à l’exception des ouvriers qui ont un poste de téléphonie IP à disposition.
 3. Les employés de l’entreprise doivent pouvoir communiquer entre eux, à l’intérieur de l’entreprise, mais également depuis l’extérieur dans le cas des commerciaux qui sont souvent en déplacement. Les types d’employés sont les suivants :
 
-..* Les ouvriers : Ils disposent d’un poste de téléphonie IP dans leur atelier pour joindre les autres départements internes.
+⋅⋅* Les ouvriers : Ils disposent d’un poste de téléphonie IP dans leur atelier pour joindre les autres départements internes.
 
-..* La secrétaire : Elle dispose d’un PC sur lequel se trouve un softphone, lui permettant de contacter n’importe qui.
+⋅⋅* La secrétaire : Elle dispose d’un PC sur lequel se trouve un softphone, lui permettant de contacter n’importe qui.
 
-..* Le service comptable : Réparti dans deux bureaux, il dispose d’un numéro unique permettant de joindre le premier comptable disponible, ainsi que d’un numéro spéciﬁque par bureau. Les comptables peuvent joindre l’extérieur et tout le monde en interne à l’exception du directeur.
+⋅⋅* Le service comptable : Réparti dans deux bureaux, il dispose d’un numéro unique permettant de joindre le premier comptable disponible, ainsi que d’un numéro spéciﬁque par bureau. Les comptables peuvent joindre l’extérieur et tout le monde en interne à l’exception du directeur.
 
-..* Les commerciaux : Réunis dans un même bureau, ils peuvent joindre l’extérieur et tout le monde en interne à l’exception du directeur. Ils disposent également de smartphones avec lesquels ils peuvent téléphoner en déplacement.
+⋅⋅* Les commerciaux : Réunis dans un même bureau, ils peuvent joindre l’extérieur et tout le monde en interne à l’exception du directeur. Ils disposent également de smartphones avec lesquels ils peuvent téléphoner en déplacement.
 
-..* La direction : Un numéro qui peut joindre tous les autres postes internes ainsi que l’extérieur. Ce numéro ne peut pas être joint directement, les appels devant transiter préalablement par la secrétaire.
+⋅⋅* La direction : Un numéro qui peut joindre tous les autres postes internes ainsi que l’extérieur. Ce numéro ne peut pas être joint directement, les appels devant transiter préalablement par la secrétaire.
 
 4. Les employés doivent pouvoir disposer d’une boîte vocale.
